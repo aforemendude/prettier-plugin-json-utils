@@ -5,9 +5,6 @@
 ### Changed
 
 - Switch to the source-available MIT + NO CLAUDE License (MITNC-1.0).
-- Set the npm license field to `SEE LICENSE IN LICENSE`.
-
----
 
 ## v1.0.0
 
