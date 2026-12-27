@@ -6,9 +6,9 @@
   "description": "A Prettier plugin for sorting JSON keys, with specialized modes for VS Code settings and package.json files.",
   "devDependencies": {
     "@types/node": "22.20.8",
-    "prettier": "3.9.6",
-    "prettier-plugin-json-utils-published": "npm:@aforemendude/prettier-plugin-json-utils@1.0.0",
-    "typescript": "7.0.2",
+    "prettier": "3.10.3",
+    "prettier-plugin-json-utils-published": "npm:@aforemendude/prettier-plugin-json-utils@1.0.1",
+    "typescript": "7.1.2",
     "vite": "8.4.6",
     "vitest": "5.1.2"
   },
